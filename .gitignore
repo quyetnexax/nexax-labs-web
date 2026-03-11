@@ -1,0 +1,17 @@
+# Ignore demo folder
+demo/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore deployment guides (optional)
+# DEPLOYMENT_GUIDE.md
+# QUICK_DEPLOY.md
+
+# Ignore editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
